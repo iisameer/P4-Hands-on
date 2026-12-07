@@ -1,0 +1,6 @@
+$ python -m pytest -q --disable-warnings tests/test_logging.py::test_rendered_json_redacts_fake_token
+.                                                                        [100%]
+1 passed, 1 warning in 0.39s
+
+$ python -m examples.redaction_demo
+{"token": "***", "device_id": "RTR-TEST", "event": "redaction_demo", "level": "info", "timestamp": "2026-12-07T04:44:17.377401Z"}

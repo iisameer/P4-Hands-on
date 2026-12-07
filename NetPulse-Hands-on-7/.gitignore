@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+netpulse.db
+netpulse.db-*
+backups/
+.env
+.env.*

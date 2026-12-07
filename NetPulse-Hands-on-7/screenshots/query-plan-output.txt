@@ -1,0 +1,12 @@
+Repeated-alert JOIN / HAVING
+  SCAN a
+  SEARCH d USING COVERING INDEX sqlite_autoindex_devices_1 (device_id=?)
+  USE TEMP B-TREE FOR GROUP BY
+Latest-alert window subquery
+  CO-ROUTINE (subquery-1)
+  CO-ROUTINE (subquery-3)
+  SCAN alerts
+  USE TEMP B-TREE FOR ORDER BY
+  SCAN (subquery-3)
+  SCAN (subquery-1)
+Integrity: ok

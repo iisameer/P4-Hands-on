@@ -1,0 +1,8 @@
+HTTP/1.1 404 Not Found
+date: Mon, 07 Dec 2026 04:44:31 GMT
+server: uvicorn
+content-length: 41
+content-type: application/json
+x-request-id: lab-trace-301
+
+{"detail":"Device unknown-404 not found"}

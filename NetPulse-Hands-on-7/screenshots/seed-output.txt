@@ -1,0 +1,15 @@
+First demo seed run:
+Backup: backups/netpulse-before-demo-20261207T052657989922Z.db
+Inserted: 4; skipped: 0
+Demo alert ID: 3; device: RTR-106; message: [DEMO H7] Simulated link interruption
+Demo alert ID: 4; device: RTR-106; message: [DEMO H7] Simulated link recovery check
+Demo alert ID: 5; device: SW-102; message: [DEMO H7] Simulated latency warning
+Demo alert ID: 6; device: DEMO-003efc33bc96; message: [DEMO H7] Simulated heartbeat warning
+
+Second demo seed run:
+Backup: backups/netpulse-before-demo-20261207T052658370625Z.db
+Inserted: 0; skipped: 4
+Demo alert ID: 3; device: RTR-106; message: [DEMO H7] Simulated link interruption
+Demo alert ID: 4; device: RTR-106; message: [DEMO H7] Simulated link recovery check
+Demo alert ID: 5; device: SW-102; message: [DEMO H7] Simulated latency warning
+Demo alert ID: 6; device: DEMO-003efc33bc96; message: [DEMO H7] Simulated heartbeat warning

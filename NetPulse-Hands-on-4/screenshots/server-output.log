@@ -1,0 +1,23 @@
+INFO:     Started server process [8843]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8003 (Press CTRL+C to quit)
+{"method": "GET", "path": "/docs", "status_code": 200, "duration_ms": 0.55, "event": "request_completed", "request_id": "a1a7a5a66e634a45bdcadc6b531b4695", "level": "info", "timestamp": "2026-12-07T04:42:10.654029Z"}
+{"method": "GET", "path": "/openapi.json", "status_code": 200, "duration_ms": 22.968, "event": "request_completed", "request_id": "180d3d30fd3b4e3fb42b63bb12bb1544", "level": "info", "timestamp": "2026-12-07T04:42:11.166302Z"}
+{"method": "GET", "path": "/devices", "status_code": 200, "duration_ms": 8.553, "event": "request_completed", "request_id": "bb8fead45f494333944c5f2463995d51", "level": "info", "timestamp": "2026-12-07T04:42:14.470579Z"}
+{"method": "GET", "path": "/alerts", "status_code": 200, "duration_ms": 3.513, "event": "request_completed", "request_id": "479b15f5769b479f9d47f8a01f53c439", "level": "info", "timestamp": "2026-12-07T04:42:14.486709Z"}
+{"device_id": "RTR-401", "event": "device_registration_requested", "request_id": "ff3ed8929f974efc81ee7074b103d809", "level": "info", "timestamp": "2026-12-07T04:42:28.110304Z"}
+{"device_id": "RTR-401", "event": "device_registered", "request_id": "ff3ed8929f974efc81ee7074b103d809", "level": "info", "timestamp": "2026-12-07T04:42:28.112531Z"}
+{"method": "POST", "path": "/devices", "status_code": 201, "duration_ms": 23.386, "event": "request_completed", "request_id": "ff3ed8929f974efc81ee7074b103d809", "level": "info", "timestamp": "2026-12-07T04:42:28.132232Z"}
+{"device_id": "RTR-401", "previous_status": "online", "status": "offline", "event": "device_status_changed", "request_id": "lab-trace-401", "level": "info", "timestamp": "2026-12-07T04:42:39.585394Z"}
+{"device_id": "RTR-401", "event": "offline_alert_created", "request_id": "lab-trace-401", "level": "info", "timestamp": "2026-12-07T04:42:39.585668Z"}
+{"method": "PATCH", "path": "/devices/{device_id}/status", "status_code": 200, "duration_ms": 29.355, "event": "request_completed", "request_id": "lab-trace-401", "level": "info", "timestamp": "2026-12-07T04:42:39.607719Z"}
+{"method": "PATCH", "path": "/devices/{device_id}/status", "status_code": 200, "duration_ms": 3.86, "event": "request_completed", "request_id": "lab-repeat-401", "level": "info", "timestamp": "2026-12-07T04:42:53.021826Z"}
+{"method": "GET", "path": "/alerts", "status_code": 200, "duration_ms": 1.767, "event": "request_completed", "request_id": "c478c9d44476498fb87040ec379a5fcf", "level": "info", "timestamp": "2026-12-07T04:42:53.032705Z"}
+{"method": "GET", "path": "/alerts", "status_code": 200, "duration_ms": 3.05, "event": "request_completed", "request_id": "564b70cf15d04d47b6c7ad32341f0886", "level": "info", "timestamp": "2026-12-07T04:42:59.646207Z"}
+{"method": "GET", "path": "/devices", "status_code": 200, "duration_ms": 2.202, "event": "request_completed", "request_id": "a39e1205eece4c38906c0955a59a02d4", "level": "info", "timestamp": "2026-12-07T04:43:10.495488Z"}
+{"method": "GET", "path": "/devices", "status_code": 200, "duration_ms": 2.228, "event": "request_completed", "request_id": "047b09ae130f48a0aac85be7977def67", "level": "info", "timestamp": "2026-12-07T04:43:12.561846Z"}
+{"error_type": "DeviceNotFoundError", "device_id": "unknown-404", "event": "device_error", "request_id": "lab-trace-301", "level": "warning", "timestamp": "2026-12-07T04:44:31.993822Z"}
+{"method": "GET", "path": "/devices/{device_id}", "status_code": 404, "duration_ms": 2.122, "event": "request_completed", "request_id": "lab-trace-301", "level": "info", "timestamp": "2026-12-07T04:44:31.994158Z"}
+{"method": "GET", "path": "/docs", "status_code": 200, "duration_ms": 0.405, "event": "request_completed", "request_id": "6a508e375be44328a5232fda592ad6a4", "level": "info", "timestamp": "2026-12-07T04:45:46.385926Z"}
+{"method": "GET", "path": "/openapi.json", "status_code": 200, "duration_ms": 0.737, "event": "request_completed", "request_id": "16266e02e2b34309a53493637edb4048", "level": "info", "timestamp": "2026-12-07T04:45:46.549538Z"}

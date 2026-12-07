@@ -1,0 +1,2 @@
+{"error_type": "DeviceNotFoundError", "device_id": "unknown-404", "event": "device_error", "request_id": "lab-trace-301", "level": "warning", "timestamp": "2026-12-07T04:44:31.993822Z"}
+{"method": "GET", "path": "/devices/{device_id}", "status_code": 404, "duration_ms": 2.122, "event": "request_completed", "request_id": "lab-trace-301", "level": "info", "timestamp": "2026-12-07T04:44:31.994158Z"}

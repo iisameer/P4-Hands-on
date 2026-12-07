@@ -1,0 +1,4 @@
+First seed run:
+Created: 15; existing: 0; current total: 15
+Second seed run:
+Created: 0; existing: 15; current total: 15

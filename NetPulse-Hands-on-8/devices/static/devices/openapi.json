@@ -1,0 +1,27 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "NetPulse Django HTML routes",
+    "version": "1.0.0",
+    "description": "Documentation for server-rendered pages. These routes return HTML, not a JSON REST API. Device creation uses authenticated Django Admin."
+  },
+  "paths": {
+    "/": {
+      "get": {
+        "summary": "Overview dashboard",
+        "responses": {"200": {"description": "Server-rendered dashboard", "content": {"text/html": {"schema": {"type": "string"}}}}}
+      }
+    },
+    "/devices/": {
+      "get": {
+        "summary": "Device inventory",
+        "parameters": [
+          {"name": "search", "in": "query", "required": false, "schema": {"type": "string"}, "description": "Search name, ID, IP or location"},
+          {"name": "device_type", "in": "query", "required": false, "schema": {"type": "string", "enum": ["router", "switch", "server"]}},
+          {"name": "status", "in": "query", "required": false, "schema": {"type": "string", "enum": ["online", "offline"]}}
+        ],
+        "responses": {"200": {"description": "Server-rendered device inventory", "content": {"text/html": {"schema": {"type": "string"}}}}}
+      }
+    }
+  }
+}

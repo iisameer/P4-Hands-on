@@ -1,0 +1,4 @@
+First seed run:
+Inserted: 15; skipped: 0
+Second seed run:
+Inserted: 0; skipped: 15

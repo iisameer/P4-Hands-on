@@ -1,0 +1,27 @@
+{% extends 'devices/base.html' %}
+{% block title %}Overview | NetPulse{% endblock %}
+{% block content %}
+<div class="breadcrumb"><span>WORKSPACE</span><span>/</span><strong>OVERVIEW</strong></div>
+<div class="page-heading">
+  <div><p class="eyebrow">NETWORK OVERVIEW</p><h1>Overview</h1><p class="subtitle">Registered network assets and reported status</p></div>
+  <a class="primary-button" href="{% url 'admin:devices_device_add' %}"><span aria-hidden="true">+</span> Add device</a>
+</div>
+<section class="metrics" aria-label="Device summary">
+  <article class="metric metric-total"><div class="metric-label">Total devices <span class="metric-glyph" aria-hidden="true">#</span></div><strong>{{ totals.total }}</strong><span>Registered inventory</span></article>
+  <article class="metric metric-online"><div class="metric-label">Online devices <span class="metric-glyph" aria-hidden="true">&#8599;</span></div><strong>{{ totals.online }}</strong><span>Reported online</span></article>
+  <article class="metric metric-offline"><div class="metric-label">Offline devices <span class="metric-glyph" aria-hidden="true">&#8600;</span></div><strong>{{ totals.offline }}</strong><span>Reported offline</span></article>
+  <article class="metric metric-locations"><div class="metric-label">Locations <span class="metric-glyph" aria-hidden="true">&#9671;</span></div><strong>{{ totals.locations }}</strong><span>Distinct locations</span></article>
+</section>
+<div class="overview-grid">
+  <section class="surface" aria-labelledby="recent-title">
+    <div class="section-heading"><div><p class="section-label">DEVICE DIRECTORY</p><h2 id="recent-title">Recent devices</h2></div><a class="text-link" href="{% url 'devices:device_list' %}">View all <span aria-hidden="true">&#8594;</span></a></div>
+    {% if recent_devices %}<div class="table-scroll"><table><thead><tr><th>DEVICE ID</th><th>NAME</th><th>TYPE</th><th>LOCATION</th><th>STATUS</th></tr></thead><tbody>
+      {% for device in recent_devices %}<tr><td class="mono">{{ device.device_id }}</td><td class="device-name">{{ device.device_name }}</td><td>{{ device.get_device_type_display }}</td><td>{{ device.location }}</td><td><span class="status {{ device.status }}"><span class="status-dot"></span>{{ device.get_status_display }}</span></td></tr>{% endfor %}
+    </tbody></table></div>{% else %}<div class="empty-state">No devices registered yet.</div>{% endif %}
+  </section>
+  <section class="locations" aria-labelledby="locations-title">
+    <div class="section-heading"><div><p class="section-label">NETWORK FOOTPRINT</p><h2 id="locations-title">Locations</h2></div><span class="section-count">{{ totals.locations }}</span></div>
+    {% for item in locations %}<div class="location-row"><span class="location-icon" aria-hidden="true">&#9671;</span><strong>{{ item.location }}</strong><span>{{ item.count }} device{{ item.count|pluralize }}</span></div>{% empty %}<div class="empty-state">No locations yet.</div>{% endfor %}
+  </section>
+</div>
+{% endblock %}

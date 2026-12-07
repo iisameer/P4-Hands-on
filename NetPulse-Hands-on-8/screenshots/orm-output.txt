@@ -1,0 +1,7 @@
+7 objects imported automatically (use -v 2 for details).
+
+All devices: 15
+Online: 11
+Routers: 5
+Chennai: 3
+Name contains Chennai: 3

@@ -1,0 +1,6 @@
+Backup: backups/netpulse-before-demo-20261207T052657989922Z.db
+Integrity: ok
+Devices preserved: 20
+Original alerts preserved: 2
+Total alerts: 6
+JOIN / GROUP BY / HAVING: [('RTR-106', 'Chennai-Edge-Router', 2)]
